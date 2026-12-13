@@ -159,7 +159,7 @@ async function withTools() {
             findCourses,
             calculateTotal
         },
-        instructions: 'Eres un asistente de catálogos de detalles de caálogos, no inventes información que no existe',
+        instructions: 'Eres un asistente de catálogos de detalles de catálogos, no inventes información que no existe',
         // Por defecto generateText se detiene tras 1 paso (isStepCount(1)): el modelo pide
         // las herramientas, se ejecutan, pero nadie le devuelve los resultados.
         // Con más pasos permitidos: paso 1 = tool calls, paso 2 = respuesta final con los datos.
