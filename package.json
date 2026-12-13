@@ -20,6 +20,7 @@
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.37",
+    "@ai-sdk/groq": "^4.0.27",
     "ai": "^7.0.59",
     "ollama-ai-provider-v2": "^4.0.1",
     "zod": "^4.4.3"

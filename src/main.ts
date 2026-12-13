@@ -1,6 +1,8 @@
 import './helpers/string-colors.js';
-import { getMessageFromModel } from './actions/get-message-model.js';
+import { getMessageFromModel, getMessageFromModelFailSafe } from './actions/get-message-model.js';
 
 console.clear();
 
-await getMessageFromModel();
+// await getMessageFromModel();
+
+await getMessageFromModelFailSafe();
